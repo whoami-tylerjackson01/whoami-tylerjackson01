@@ -53,25 +53,25 @@ The HTML, CSS, Markdown formatting, and visual presentation of this GitHub portf
 
 Secure network-attached storage deployment incorporating encrypted ZFS storage, SMB file sharing, user and group-based access controls, secure remote connectivity, and remote power management.
 
-[View Project](placeholder)
+[View Project](https://github.com/whoami-tylerjackson01/Secure-TrueNAS-Home-NAS-Deployment)
 
 ### 02 | Backrooms.local Small Office Project | Active Directory Home Lab
 
 Simulated small office IT infrastructure incorporating Windows Server, Active Directory Domain Services, DNS, DHCP, Group Policy, centralized identity management, domain-integrated file sharing, and IT support workflows.
 
-[View Project](placeholder)
+[View Project](https://github.com/whoami-tylerjackson01/Backrooms.local-Small-Office-AD-Home-Lab)
 
 ### 03 | Backup Linux File Server
 
 Linux-based backup file server integrated into an existing Active Directory environment, incorporating centralized authentication, file sharing, and group-based access controls.
 
-[View Project](placeholder)
+[View Project](https://github.com/whoami-tylerjackson01/Backup-Linux-File-Server)
 
 ### 04 | Hybrid Cloud Identity and Access Management
 
 Hybrid cloud infrastructure project focused on extending an existing on-premises Active Directory environment into the cloud, incorporating centralized identity management, directory synchronization, access management, and single sign-on (SSO).
 
-[View Project](placeholder)
+[View Project](https://github.com/whoami-tylerjackson01/Hybrid-Cloud-Identity-and-Access-Management)
 
 ---
 
